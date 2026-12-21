@@ -1,0 +1,10 @@
+name: ara3248
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clockmaking Technique Coach — builds a timed step-by-step session plan for clockmaking practice, with rest blocks (ARA 3248, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3248:
+    main: src/main.cr
